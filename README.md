@@ -110,9 +110,8 @@ El proyecto incluye un documento técnico que desarrolla:
 ## 📊 Visualización del proyecto
 
 El proyecto cuenta con un dashboard web interactivo para explorar la evolución de los índices soberanos y sus principales indicadores.
-
-La página puede ejecutarse localmente mediante un navegador y publicarse utilizando GitHub Pages.
-
+Publicado en GitHub Pages.
+https://rv239120-eng.github.io/Indices_Soberanos/INDICES_SOBERANOS/indices_soberanos.html
 ## 📚 Fuente de información
 
 Ministerio de Economía y Finanzas del Perú (MEF).
