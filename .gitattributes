@@ -1,1 +1,1 @@
-*.sql linguist-detectable=true
+INDICES_SOBERANOS/sql/*.sql linguist-detectable=true
